@@ -85,18 +85,17 @@
         </td>
       </tr>
       <tr>
-        <td valign="middle"><a href="https://github.com/prasodium/RetailFlow"><b>RetailFlow</b></a></td>
-        <td valign="middle">Full-stack retail platform: POS and<br />inventory dashboard, AI-powered storefront.</td>
+        <td valign="middle"><a href="https://github.com/prasodium/PhotoShort"><b>PhotoShort</b></a></td>
+        <td valign="middle">Offline desktop app that sorts mixed photos<br />into trip and event folders using AI.</td>
         <td valign="middle">
-          <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" /><br />
-            <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt" />
         </td>
       </tr>
       <tr>
-        <td valign="middle"><a href="https://github.com/prasodium/ai-interviewer"><b>ai&#8209;interviewer</b></a></td>
-        <td valign="middle">Practice realistic job interviews<br />with an AI interviewer.</td>
+        <td valign="middle"><a href="https://github.com/prasodium/MacGuard"><b>MacGuard</b></a></td>
+        <td valign="middle">macOS anti-theft app: alarm, screen lock and<br />location email if the charger is unplugged.</td>
         <td valign="middle">
-          <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+          <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" /> <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
         </td>
       </tr>
       </table>
